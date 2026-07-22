@@ -67,6 +67,8 @@ vcpkg_installed/
 # test output & cache
 Testing/
 .cache/
+results/
+*.ncu-rep
 
 # Local-only infrastructure settings, recovery bundles, and profiler archives
 .cluster-private/
