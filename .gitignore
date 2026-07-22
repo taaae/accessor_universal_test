@@ -37,7 +37,7 @@
 # Executables
 *.exe
 *.out
-!results/*.out
+!results/**/*.out
 *.app
 
 # Build directories
@@ -69,7 +69,7 @@ vcpkg_installed/
 Testing/
 .cache/
 *.ncu-rep
-!results/*.ncu-rep
+!results/**/*.ncu-rep
 
 # Local-only infrastructure settings, recovery bundles, and profiler archives
 .cluster-private/
