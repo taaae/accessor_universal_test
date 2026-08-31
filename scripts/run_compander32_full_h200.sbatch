@@ -10,6 +10,9 @@
 #SBATCH --output=results/031_compander32_conversion_cost/slurm-full-%j.out
 #SBATCH --export=ALL,TMPDIR=/tmp
 
+# Submit with --nodelist=compute-h200-node-3,compute-h200-node-4. Slurm chooses the
+# first available node; the runner rejects any other host and non-H200 device.
+
 set -eo pipefail
 repo_dir="${SLURM_SUBMIT_DIR:?submit from the repository root}"
 if [[ ! -x "${repo_dir}/scripts/run_compander32_benchmark.sh" ]]; then
